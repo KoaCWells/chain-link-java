@@ -1,0 +1,17 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.righttomove.chainlink</groupId>
+    <artifactId>chain-link</artifactId>
+    <version>1</version>
+
+    <name>ChainLink - RightToMove Discord Bot</name>
+
+
+    <dependencies>
+        <dependency>
+            <groupId>net.dv8tion</groupId>
+            <artifactId>JDA</artifactId>
+            <version>6.1.1</version>
+        </dependency>
+    </dependencies>
+</project>
